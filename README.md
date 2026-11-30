@@ -19,6 +19,7 @@
 [![Video de la S01: YouTube](https://img.shields.io/badge/video%20S01-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![Video de la S02: YouTube](https://img.shields.io/badge/video%20S02-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![Video de la S03: YouTube](https://img.shields.io/badge/video%20S03-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
+[![Video de la S04: YouTube](https://img.shields.io/badge/video%20S04-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/JpdJczxKkIM)
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC%20BY%204.0-F2F0EB?style=for-the-badge&labelColor=121110)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 </div>
@@ -37,17 +38,17 @@ Lab, US-Golden-Flow; `init-example` copia la versión que distribuye el KaxaNuk 
 propias cifras.
 
 > [!IMPORTANT]
-> **El Bootcamp ahora tiene seis sesiones:** la S05 es la atribución, y la S06 el paper trading
-> y el pitch de tu estrategia. **Ya están las slides de la S04:** *Simula tus portafolios: el
-> backtest, neto de costos*. La S01, la S02 y la S03 también se actualizaron: sus cifras vienen de
-> Golden-Flow reconstruido en el Lab. Ya está
-> la grabación de la S03: mírala con sus slides al lado.
+> **Ya está la grabación de la S04:** *Simula tus portafolios: el backtest, neto de costos*.
+> Mírala con sus slides al lado. **El Bootcamp ahora tiene seis sesiones:** la S05 es la
+> atribución, y la S06 el paper trading y el pitch de tu estrategia.
 
 <div align="center">
 
-[![Mira la S03 en YouTube](https://img.youtube.com/vi/rT40-64VxgI/maxresdefault.jpg)](https://youtu.be/rT40-64VxgI?t=522)
+[![Mira la S04 en YouTube](https://img.youtube.com/vi/JpdJczxKkIM/maxresdefault.jpg)](https://youtu.be/JpdJczxKkIM)
 
-**[▶ Mira la S03 · Escribe tu hipótesis y construye los portafolios históricos](https://youtu.be/rT40-64VxgI?t=522)**
+**[▶ Mira la S04 · Simula tus portafolios: el backtest, neto de costos](https://youtu.be/JpdJczxKkIM)**
+
+[▶ Mira la S03 · Escribe tu hipótesis y construye los portafolios históricos](https://youtu.be/rT40-64VxgI?t=522)
 
 [▶ Mira la S02 · De la idea a la señal: objetivo, universo y datos](https://youtu.be/rdh02OIDZvE)
 
@@ -102,7 +103,7 @@ flowchart LR
 | 🟥 | [**S01 · Crea tu investigador y aprende a usar el Lab**](S01%20Crea%20tu%20investigador%20y%20aprende%20a%20usar%20el%20Lab.html)<br/>**Disponible** · [Video](https://youtu.be/g_ETCXjbD0E) · [HTML](S01%20Crea%20tu%20investigador%20y%20aprende%20a%20usar%20el%20Lab.html) · [PDF](S01%20Crea%20tu%20investigador%20y%20aprende%20a%20usar%20el%20Lab.pdf) | Instalas tu investigador y lo entrenas con papers. Conoces el Investment Lab y ves cada parte de una estrategia en Golden-Flow. | Tu investigador, con nombre · tu primera nota citada · una idea que probar |
 | 🟥 | [**S02 · De la idea a la señal: objetivo, universo y datos**](S02%20De%20la%20idea%20a%20la%20se%C3%B1al%20-%20objetivo%2C%20universo%20y%20datos.html)<br/>**Disponible** · [Video](https://youtu.be/rdh02OIDZvE) · [HTML](S02%20De%20la%20idea%20a%20la%20se%C3%B1al%20-%20objetivo%2C%20universo%20y%20datos.html) · [PDF](S02%20De%20la%20idea%20a%20la%20se%C3%B1al%20-%20objetivo%2C%20universo%20y%20datos.pdf) | Escribes la idea de tu estrategia y sus afirmaciones, con papers a favor y en contra. Construyes su universo con las empresas que dejaron de cotizar, descargas los datos y analizas tu señal antes de cualquier portafolio. | Tu `OBJECTIVE.md` · tu universo · tus datos · tu señal analizada |
 | 🟥 | [**S03 · Escribe tu hipótesis y construye los portafolios históricos**](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html)<br/>**Disponible** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html) · [PDF](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.pdf) | Escribes la hipótesis de tu experimento 1 antes de la regla. Construyes tus portafolios históricos con lo que se sabía cada día: point in time, eventos corporativos y sectores. | Tu blueprint · tu regla y su control · tus portafolios |
-| 🟥 | [**S04 · Simula tus portafolios: el backtest, neto de costos**](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html)<br/>**Disponible** · [HTML](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html) · [PDF](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.pdf) | Conviertes tus portafolios en un historial con el Backtest Engine, neto de costos, contra tu control, el KN US Equity Core y SPY. Lo lees por periodo y das un primer vistazo a los modelos de factores. | Tu historial · tu `FINDINGS_1.md` |
+| 🟥 | [**S04 · Simula tus portafolios: el backtest, neto de costos**](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html)<br/>**Disponible** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html) · [PDF](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.pdf) | Conviertes tus portafolios en un historial con el Backtest Engine, neto de costos, contra tu control, el KN US Equity Core y SPY. Lo lees por periodo y das un primer vistazo a los modelos de factores. | Tu historial · tu `FINDINGS_1.md` |
 | ⬜ | **S05 · Atribuye su rendimiento: de dónde vino**<br/>Semana 5 | Repartes tu historial por sector y por factor contra el KN US Equity Core: lo que pagó el mercado, y lo que es propio de tu regla. | De dónde vino su rendimiento · tu `RESULTS.md` |
 | ⬜ | **S06 · Paper trading y el pitch de tu estrategia**<br/>Semana 6 | Lees tu estrategia contra el filtro, en dos capas, y aprendes cómo se congela un portafolio y se corre en papel. La presentas en tu propia presentación. | Tu veredicto, por escrito · tu pitch |
 
