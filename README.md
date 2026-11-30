@@ -19,6 +19,7 @@
 [![S01 video: YouTube](https://img.shields.io/badge/S01%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![S02 video: YouTube](https://img.shields.io/badge/S02%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![S03 video: YouTube](https://img.shields.io/badge/S03%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
+[![S04 video: YouTube](https://img.shields.io/badge/S04%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/JpdJczxKkIM)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-F2F0EB?style=for-the-badge&labelColor=121110)](https://creativecommons.org/licenses/by/4.0/)
 
 </div>
@@ -36,16 +37,17 @@ US-Golden-Flow; `init-example` copies the version the KaxaNuk Researcher ships, 
 its own.
 
 > [!IMPORTANT]
-> **The Bootcamp now has six sessions:** S05 is attribution, and S06 paper trading and your
-> strategy's pitch. **S04's slides are out:** *Simulate Your Books: the Backtest, Net of Costs*. S01
-> to S03 are updated too: their figures come from Golden-Flow rebuilt on the Lab. S03's recording is out, in Spanish: watch it with its slides
-> beside you.
+> **S04's recording is out:** *Simulate Your Books: the Backtest, Net of Costs*, in Spanish.
+> Watch it with its slides beside you. **The Bootcamp now has six sessions:** S05 is
+> attribution, and S06 paper trading and your strategy's pitch.
 
 <div align="center">
 
-[![Watch S03 on YouTube](https://img.youtube.com/vi/rT40-64VxgI/maxresdefault.jpg)](https://youtu.be/rT40-64VxgI?t=522)
+[![Watch S04 on YouTube](https://img.youtube.com/vi/JpdJczxKkIM/maxresdefault.jpg)](https://youtu.be/JpdJczxKkIM)
 
-**[▶ Watch S03 · Write Your Hypothesis and Build the Historical Portfolios](https://youtu.be/rT40-64VxgI?t=522)**
+**[▶ Watch S04 · Simulate Your Books: the Backtest, Net of Costs](https://youtu.be/JpdJczxKkIM)**
+
+[▶ Watch S03 · Write Your Hypothesis and Build the Historical Portfolios](https://youtu.be/rT40-64VxgI?t=522)
 
 [▶ Watch S02 · From Idea to Signal: Objective, Universe and Data](https://youtu.be/rdh02OIDZvE)
 
@@ -98,7 +100,7 @@ flowchart LR
 | 🟥 | [**S01 · Create Your Researcher and Learn to Use the Lab**](S01%20Create%20Your%20Researcher%20and%20Learn%20to%20Use%20the%20Lab.html)<br/>**Available** · [Video](https://youtu.be/g_ETCXjbD0E) · [HTML](S01%20Create%20Your%20Researcher%20and%20Learn%20to%20Use%20the%20Lab.html) · [PDF](S01%20Create%20Your%20Researcher%20and%20Learn%20to%20Use%20the%20Lab.pdf) | Install your researcher and train it with papers. Meet the Investment Lab, and see each part of a strategy on Golden-Flow. | Your researcher, named · your first cited note · an idea to test |
 | 🟥 | [**S02 · From Idea to Signal: Objective, Universe and Data**](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html)<br/>**Available** · [Video](https://youtu.be/rdh02OIDZvE) · [HTML](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html) · [PDF](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.pdf) | Write your strategy's idea and its claims, with papers for and against. Build its universe with the dead stocks kept, download the data and analyze your signal before any portfolio. | Your `OBJECTIVE.md` · your universe · your data · your signal, analyzed |
 | 🟥 | [**S03 · Write Your Hypothesis and Build the Historical Portfolios**](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html)<br/>**Available** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html) · [PDF](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.pdf) | Write your experiment 1 hypothesis before the rule. Build your historical books with what was known each day: point in time, corporate events and sectors. | Your blueprint · your rule and its control · your books |
-| 🟥 | [**S04 · Simulate Your Books: the Backtest, Net of Costs**](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)<br/>**Available** · [HTML](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html) · [PDF](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf) | Turn your books into a track record with the Backtest Engine, net of costs, against your control, the KN US Equity Core and SPY. Read it by period, and take a first look at factor models. | Your track record · your `FINDINGS_1.md` |
+| 🟥 | [**S04 · Simulate Your Books: the Backtest, Net of Costs**](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)<br/>**Available** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html) · [PDF](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf) | Turn your books into a track record with the Backtest Engine, net of costs, against your control, the KN US Equity Core and SPY. Read it by period, and take a first look at factor models. | Your track record · your `FINDINGS_1.md` |
 | ⬜ | **S05 · Attribute Its Return: Where It Came From**<br/>Week 5 | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
 | ⬜ | **S06 · Paper Trading and Your Strategy's Pitch**<br/>Week 6 | Read your strategy against the gate, in two layers, and learn how a book is frozen and run on paper. Present it in your own deck. | Your verdict, in writing · your pitch |
 
