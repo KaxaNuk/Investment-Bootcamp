@@ -22,6 +22,7 @@
 [![S02 video: YouTube](https://img.shields.io/badge/S02%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![S03 video: YouTube](https://img.shields.io/badge/S03%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
 [![S04 video: YouTube](https://img.shields.io/badge/S04%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/JpdJczxKkIM)
+[![S05 video: YouTube](https://img.shields.io/badge/S05%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/QKRooRinkFw)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-F2F0EB?style=for-the-badge&labelColor=121110)](https://creativecommons.org/licenses/by/4.0/)
 
 </div>
@@ -39,15 +40,17 @@ US-Golden-Flow; `init-example` copies the version the KaxaNuk Researcher ships, 
 its own.
 
 > [!IMPORTANT]
-> **S05's slides are out, *Attribute Its Return: Where It Came From*:** by sector, where the
-> book won or lost; by factor, what the market paid and what is the rule's own. S01 to S04
-> are updated too. And S04's recording is out, in Spanish: watch it with its slides beside you.
+> **S05's recording is out:** *Attribute Its Return: Where It Came From*, in Spanish: by
+> sector, where the book won or lost; by factor, what the market paid and what is the rule's
+> own. Watch it with its slides beside you.
 
 <div align="center">
 
-[![Watch S04 on YouTube](https://img.youtube.com/vi/JpdJczxKkIM/maxresdefault.jpg)](https://youtu.be/JpdJczxKkIM)
+[![Watch S05 on YouTube](https://img.youtube.com/vi/QKRooRinkFw/maxresdefault.jpg)](https://youtu.be/QKRooRinkFw)
 
-**[▶ Watch S04 · Simulate Your Books: the Backtest, Net of Costs](https://youtu.be/JpdJczxKkIM)**
+**[▶ Watch S05 · Attribute Its Return: Where It Came From](https://youtu.be/QKRooRinkFw)**
+
+[▶ Watch S04 · Simulate Your Books: the Backtest, Net of Costs](https://youtu.be/JpdJczxKkIM)
 
 [▶ Watch S03 · Write Your Hypothesis and Build the Historical Portfolios](https://youtu.be/rT40-64VxgI?t=522)
 
@@ -103,7 +106,7 @@ flowchart LR
 | 🟥 | [**S02 · From Idea to Signal: Objective, Universe and Data**](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html)<br/>**Available** · [Video](https://youtu.be/rdh02OIDZvE) · [HTML](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html) · [PDF](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.pdf) | Write your strategy's idea and its claims, with papers for and against. Build its universe with the dead stocks kept, download the data and analyze your signal before any portfolio. | Your `OBJECTIVE.md` · your universe · your data · your signal, analyzed |
 | 🟥 | [**S03 · Write Your Hypothesis and Build the Historical Portfolios**](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html)<br/>**Available** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html) · [PDF](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.pdf) | Write your experiment 1 hypothesis before the rule. Build your historical books with what was known each day: point in time, corporate events and sectors. | Your blueprint · your rule and its control · your books |
 | 🟥 | [**S04 · Simulate Your Books: the Backtest, Net of Costs**](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)<br/>**Available** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html) · [PDF](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf) | Turn your books into a track record with the Backtest Engine, net of costs, against your control, the KN US Equity Core and SPY. Read it by period, and take a first look at factor models. | Your track record · your `FINDINGS_1.md` |
-| 🟥 | [**S05 · Attribute Its Return: Where It Came From**](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)<br/>**Available** · [HTML](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html) · [PDF](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf) | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
+| 🟥 | [**S05 · Attribute Its Return: Where It Came From**](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)<br/>**Available** · [Video](https://youtu.be/QKRooRinkFw) · [HTML](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html) · [PDF](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf) | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
 | ⬜ | **S06 · Paper Trading and Your Strategy's Pitch**<br/>Week 6 | Read your strategy against the gate, in two layers, and learn how a book is frozen and run on paper. Present it in your own deck. | Your verdict, in writing · your pitch |
 
 ## S01 · Create Your Researcher and Learn to Use the Lab
