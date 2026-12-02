@@ -16,6 +16,8 @@
 [![S03 slides: PDF](https://img.shields.io/badge/S03%20slides-PDF-E84328?style=for-the-badge)](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.pdf)
 [![S04 slides: HTML](https://img.shields.io/badge/S04%20slides-HTML-E84328?style=for-the-badge)](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)
 [![S04 slides: PDF](https://img.shields.io/badge/S04%20slides-PDF-E84328?style=for-the-badge)](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf)
+[![S05 slides: HTML](https://img.shields.io/badge/S05%20slides-HTML-E84328?style=for-the-badge)](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)
+[![S05 slides: PDF](https://img.shields.io/badge/S05%20slides-PDF-E84328?style=for-the-badge)](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf)
 [![S01 video: YouTube](https://img.shields.io/badge/S01%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![S02 video: YouTube](https://img.shields.io/badge/S02%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![S03 video: YouTube](https://img.shields.io/badge/S03%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
@@ -37,9 +39,9 @@ US-Golden-Flow; `init-example` copies the version the KaxaNuk Researcher ships, 
 its own.
 
 > [!IMPORTANT]
-> **S04's recording is out:** *Simulate Your Books: the Backtest, Net of Costs*, in Spanish.
-> Watch it with its slides beside you. **The Bootcamp now has six sessions:** S05 is
-> attribution, and S06 paper trading and your strategy's pitch.
+> **S05's slides are out, *Attribute Its Return: Where It Came From*:** by sector, where the
+> book won or lost; by factor, what the market paid and what is the rule's own. S01 to S04
+> are updated too. And S04's recording is out, in Spanish: watch it with its slides beside you.
 
 <div align="center">
 
@@ -68,7 +70,7 @@ flowchart LR
     style S02 fill:#E84328,stroke:#E84328,color:#ffffff
     style S03 fill:#E84328,stroke:#E84328,color:#ffffff
     style S04 fill:#E84328,stroke:#E84328,color:#ffffff
-    style S05 fill:#F2F0EB,stroke:#121110,color:#121110
+    style S05 fill:#E84328,stroke:#E84328,color:#ffffff
     style S06 fill:#F2F0EB,stroke:#121110,color:#121110
 ```
 
@@ -101,7 +103,7 @@ flowchart LR
 | 🟥 | [**S02 · From Idea to Signal: Objective, Universe and Data**](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html)<br/>**Available** · [Video](https://youtu.be/rdh02OIDZvE) · [HTML](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.html) · [PDF](S02%20From%20Idea%20to%20Signal%20-%20Objective%2C%20Universe%20and%20Data.pdf) | Write your strategy's idea and its claims, with papers for and against. Build its universe with the dead stocks kept, download the data and analyze your signal before any portfolio. | Your `OBJECTIVE.md` · your universe · your data · your signal, analyzed |
 | 🟥 | [**S03 · Write Your Hypothesis and Build the Historical Portfolios**](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html)<br/>**Available** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html) · [PDF](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.pdf) | Write your experiment 1 hypothesis before the rule. Build your historical books with what was known each day: point in time, corporate events and sectors. | Your blueprint · your rule and its control · your books |
 | 🟥 | [**S04 · Simulate Your Books: the Backtest, Net of Costs**](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)<br/>**Available** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html) · [PDF](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf) | Turn your books into a track record with the Backtest Engine, net of costs, against your control, the KN US Equity Core and SPY. Read it by period, and take a first look at factor models. | Your track record · your `FINDINGS_1.md` |
-| ⬜ | **S05 · Attribute Its Return: Where It Came From**<br/>Week 5 | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
+| 🟥 | [**S05 · Attribute Its Return: Where It Came From**](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)<br/>**Available** · [HTML](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html) · [PDF](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf) | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
 | ⬜ | **S06 · Paper Trading and Your Strategy's Pitch**<br/>Week 6 | Read your strategy against the gate, in two layers, and learn how a book is frozen and run on paper. Present it in your own deck. | Your verdict, in writing · your pitch |
 
 ## S01 · Create Your Researcher and Learn to Use the Lab
@@ -153,8 +155,9 @@ flowchart LR
   Attribution Analysis: what the market paid, what the styles and sectors paid, and what is your
   rule's own.
 - **You leave with:** where its return came from, in two layers and a pass; your `RESULTS.md`.
-- **Checkpoint, AI off:** what each layer answers; why a factor model cannot see an absolute rule,
-  and what does; what moved the residual; what the gate's P2 asks.
+- **Checkpoint, AI off:** what each layer answers; how the gate's P2 learns, by factor, whether
+  the book has a return of its own; against what that is read; why the backtest and the
+  attribution give different figures for the same days.
 - **Before it, if you start from zero:** FM P05 *What a Strategy Is, and Who It Must Beat*; MF P03
   *Do They Move Together?*; MF P04 *Chance: the Normal Curve and Fat Tails*.
 
@@ -220,7 +223,7 @@ One rule runs through all four workshops: write down what you expect, save it, t
 
 ## 💬 Questions
 
-Ask your researcher first: say *"I'm on Bootcamp S04"*. Then write to
+Ask your researcher first: say *"I'm on Bootcamp S05"*. Then write to
 [workshops@kaxanuk.mx](mailto:workshops@kaxanuk.mx).
 
 ---
