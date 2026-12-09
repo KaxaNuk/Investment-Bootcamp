@@ -18,6 +18,8 @@
 [![S04 slides: PDF](https://img.shields.io/badge/S04%20slides-PDF-E84328?style=for-the-badge)](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf)
 [![S05 slides: HTML](https://img.shields.io/badge/S05%20slides-HTML-E84328?style=for-the-badge)](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)
 [![S05 slides: PDF](https://img.shields.io/badge/S05%20slides-PDF-E84328?style=for-the-badge)](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf)
+[![S06 slides: HTML](https://img.shields.io/badge/S06%20slides-HTML-E84328?style=for-the-badge)](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.html)
+[![S06 slides: PDF](https://img.shields.io/badge/S06%20slides-PDF-E84328?style=for-the-badge)](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.pdf)
 [![S01 video: YouTube](https://img.shields.io/badge/S01%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![S02 video: YouTube](https://img.shields.io/badge/S02%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![S03 video: YouTube](https://img.shields.io/badge/S03%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
@@ -40,9 +42,10 @@ US-Golden-Flow; `init-example` copies the version the KaxaNuk Researcher ships, 
 its own.
 
 > [!IMPORTANT]
-> **S05's recording is out:** *Attribute Its Return: Where It Came From*, in Spanish: by
-> sector, where the book won or lost; by factor, what the market paid and what is the rule's
-> own. Watch it with its slides beside you.
+> **S06's slides are out, *Paper Trading and Your Strategy's Pitch*:** one exit changed in
+> Experiment 2, the gate read in two layers, what putting a book on paper means, and a worked
+> pitch of the example. And S05's recording is out, in Spanish: watch it with its slides beside
+> you.
 
 <div align="center">
 
@@ -74,7 +77,7 @@ flowchart LR
     style S03 fill:#E84328,stroke:#E84328,color:#ffffff
     style S04 fill:#E84328,stroke:#E84328,color:#ffffff
     style S05 fill:#E84328,stroke:#E84328,color:#ffffff
-    style S06 fill:#F2F0EB,stroke:#121110,color:#121110
+    style S06 fill:#E84328,stroke:#E84328,color:#ffffff
 ```
 
 ## 📅 How it works
@@ -107,7 +110,7 @@ flowchart LR
 | 🟥 | [**S03 · Write Your Hypothesis and Build the Historical Portfolios**](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html)<br/>**Available** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.html) · [PDF](S03%20Write%20Your%20Hypothesis%20and%20Build%20the%20Historical%20Portfolios.pdf) | Write your experiment 1 hypothesis before the rule. Build your historical books with what was known each day: point in time, corporate events and sectors. | Your blueprint · your rule and its control · your books |
 | 🟥 | [**S04 · Simulate Your Books: the Backtest, Net of Costs**](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html)<br/>**Available** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.html) · [PDF](S04%20Simulate%20Your%20Books%20-%20the%20Backtest%2C%20Net%20of%20Costs.pdf) | Turn your books into a track record with the Backtest Engine, net of costs, against your control, the KN US Equity Core and SPY. Read it by period, and take a first look at factor models. | Your track record · your `FINDINGS_1.md` |
 | 🟥 | [**S05 · Attribute Its Return: Where It Came From**](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html)<br/>**Available** · [Video](https://youtu.be/QKRooRinkFw) · [HTML](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.html) · [PDF](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf) | Split your track record by sector and by factor against the KN US Equity Core: what the market paid, and what is your rule's own. | Where its return came from · your `RESULTS.md` |
-| ⬜ | **S06 · Paper Trading and Your Strategy's Pitch**<br/>Week 6 | Read your strategy against the gate, in two layers, and learn how a book is frozen and run on paper. Present it in your own deck. | Your verdict, in writing · your pitch |
+| 🟥 | [**S06 · Paper Trading and Your Strategy's Pitch**](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.html)<br/>**Available** · [HTML](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.html) · [PDF](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.pdf) | Read your strategy against the gate, in two layers, and learn how a book is frozen and run on paper. Present it in your own deck. | Your verdict, in writing · your pitch |
 
 ## S01 · Create Your Researcher and Learn to Use the Lab
 
@@ -170,8 +173,8 @@ flowchart LR
   frozen and run on paper, and what is watched out of sample; present your strategy in your own
   deck.
 - **You leave with:** your verdict, in writing; your pitch.
-- **Checkpoint, AI off:** the gate's two layers, and why in that order; what each outcome allows;
-  what is frozen, and why nothing is refitted; what travels beside each figure in your pitch.
+- **Checkpoint, AI off:** better than what; the gate's two layers, and why in that order; what is
+  frozen, and why nothing is refitted; what travels beside each figure in your pitch.
 - **Before it, if you start from zero:** MF P05 *Luck or Skill?*; MF P06 *Models and Their Error*;
   CF P06 *Save Your Versions, Share Your Work*.
 
@@ -226,7 +229,7 @@ One rule runs through all four workshops: write down what you expect, save it, t
 
 ## 💬 Questions
 
-Ask your researcher first: say *"I'm on Bootcamp S05"*. Then write to
+Ask your researcher first: say *"I'm on Bootcamp S06"*. Then write to
 [workshops@kaxanuk.mx](mailto:workshops@kaxanuk.mx).
 
 ---
