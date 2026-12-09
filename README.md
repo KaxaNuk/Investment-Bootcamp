@@ -18,6 +18,8 @@
 [![Slides de la S04: PDF](https://img.shields.io/badge/slides%20S04-PDF-E84328?style=for-the-badge)](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.pdf)
 [![Slides de la S05: HTML](https://img.shields.io/badge/slides%20S05-HTML-E84328?style=for-the-badge)](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.html)
 [![Slides de la S05: PDF](https://img.shields.io/badge/slides%20S05-PDF-E84328?style=for-the-badge)](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.pdf)
+[![Slides de la S06: HTML](https://img.shields.io/badge/slides%20S06-HTML-E84328?style=for-the-badge)](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html)
+[![Slides de la S06: PDF](https://img.shields.io/badge/slides%20S06-PDF-E84328?style=for-the-badge)](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.pdf)
 [![Video de la S01: YouTube](https://img.shields.io/badge/video%20S01-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![Video de la S02: YouTube](https://img.shields.io/badge/video%20S02-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![Video de la S03: YouTube](https://img.shields.io/badge/video%20S03-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
@@ -41,9 +43,10 @@ Lab, US-Golden-Flow; `init-example` copia la versión que distribuye el KaxaNuk 
 propias cifras.
 
 > [!IMPORTANT]
-> **Ya está la grabación de la S05:** *Atribuye su rendimiento: de dónde vino*: por sector,
-> dónde ganó o perdió el portafolio; por factor, lo que pagó el mercado y lo que es propio de
-> la regla. Mírala con sus slides al lado.
+> **Ya están los slides de la S06, *Paper trading y el pitch de tu estrategia*:** una salida
+> que cambió en el Experimento 2, el filtro leído en dos capas, qué quiere decir poner un
+> portafolio en papel, y un pitch trabajado del ejemplo. Y ya está la grabación de la S05: mírala
+> con sus slides al lado.
 
 <div align="center">
 
@@ -75,7 +78,7 @@ flowchart LR
     style S03 fill:#E84328,stroke:#E84328,color:#ffffff
     style S04 fill:#E84328,stroke:#E84328,color:#ffffff
     style S05 fill:#E84328,stroke:#E84328,color:#ffffff
-    style S06 fill:#F2F0EB,stroke:#121110,color:#121110
+    style S06 fill:#E84328,stroke:#E84328,color:#ffffff
 ```
 
 ## 📅 Cómo funciona
@@ -110,7 +113,7 @@ flowchart LR
 | 🟥 | [**S03 · Escribe tu hipótesis y construye los portafolios históricos**](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html)<br/>**Disponible** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html) · [PDF](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.pdf) | Escribes la hipótesis de tu experimento 1 antes de la regla. Construyes tus portafolios históricos con lo que se sabía cada día: point in time, eventos corporativos y sectores. | Tu blueprint · tu regla y su control · tus portafolios |
 | 🟥 | [**S04 · Simula tus portafolios: el backtest, neto de costos**](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html)<br/>**Disponible** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html) · [PDF](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.pdf) | Conviertes tus portafolios en un historial con el Backtest Engine, neto de costos, contra tu control, el KN US Equity Core y SPY. Lo lees por periodo y das un primer vistazo a los modelos de factores. | Tu historial · tu `FINDINGS_1.md` |
 | 🟥 | [**S05 · Atribuye su rendimiento: de dónde vino**](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.html)<br/>**Disponible** · [Video](https://youtu.be/QKRooRinkFw) · [HTML](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.html) · [PDF](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.pdf) | Repartes tu historial por sector y por factor contra el KN US Equity Core: lo que pagó el mercado, y lo que es propio de tu regla. | De dónde vino su rendimiento · tu `RESULTS.md` |
-| ⬜ | **S06 · Paper trading y el pitch de tu estrategia**<br/>Semana 6 | Lees tu estrategia contra el filtro, en dos capas, y aprendes cómo se congela un portafolio y se corre en papel. La presentas en tu propia presentación. | Tu veredicto, por escrito · tu pitch |
+| 🟥 | [**S06 · Paper trading y el pitch de tu estrategia**](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html)<br/>**Disponible** · [HTML](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html) · [PDF](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.pdf) | Lees tu estrategia contra el filtro, en dos capas, y aprendes cómo se congela un portafolio y se corre en papel. La presentas en tu propia presentación. | Tu veredicto, por escrito · tu pitch |
 
 ## S01 · Crea tu investigador y aprende a usar el Lab
 
@@ -173,8 +176,8 @@ flowchart LR
   congela un portafolio y se corre en papel, y qué se vigila fuera de muestra; presentas tu
   estrategia en tu propia presentación.
 - **Te vas con:** tu veredicto, por escrito; tu pitch.
-- **Evaluación, sin IA:** las dos capas del filtro, y por qué en ese orden; qué permite cada
-  desenlace; qué se congela, y por qué nada se reajusta; qué va junto a cada cifra de tu pitch.
+- **Evaluación, sin IA:** mejor que qué; las dos capas del filtro, y por qué en ese orden; qué se
+  congela, y por qué nada se reajusta; qué va junto a cada cifra de tu pitch.
 - **Antes, si empiezas de cero:** MF P05 *Luck or Skill?*; MF P06 *Models and Their Error*; CF P06
   *Save Your Versions, Share Your Work*.
 
@@ -233,7 +236,7 @@ Una regla recorre los cuatro talleres: escribe lo que esperas, guárdalo, y lueg
 
 ## 💬 Preguntas
 
-Pregúntale primero a tu investigador: dile *"voy en la S05 del Bootcamp"*. Luego escribe a
+Pregúntale primero a tu investigador: dile *"voy en la S06 del Bootcamp"*. Luego escribe a
 [workshops@kaxanuk.mx](mailto:workshops@kaxanuk.mx).
 
 ---
