@@ -25,6 +25,7 @@
 [![Video de la S03: YouTube](https://img.shields.io/badge/video%20S03-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
 [![Video de la S04: YouTube](https://img.shields.io/badge/video%20S04-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/JpdJczxKkIM)
 [![Video de la S05: YouTube](https://img.shields.io/badge/video%20S05-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/QKRooRinkFw)
+[![Video de la S06: YouTube](https://img.shields.io/badge/video%20S06-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/UWn1whN1Bo8)
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC%20BY%204.0-F2F0EB?style=for-the-badge&labelColor=121110)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 </div>
@@ -43,16 +44,18 @@ Lab, US-Golden-Flow; `init-example` copia la versión que distribuye el KaxaNuk 
 propias cifras.
 
 > [!IMPORTANT]
-> **Ya están los slides de la S06, *Paper trading y el pitch de tu estrategia*:** una salida
+> **Ya está la grabación de la S06:** *Paper trading y el pitch de tu estrategia*: una salida
 > que cambió en el Experimento 2, el filtro leído en dos capas, qué quiere decir poner un
-> portafolio en papel, y un pitch trabajado del ejemplo. Y ya está la grabación de la S05: mírala
-> con sus slides al lado.
+> portafolio en papel, y un pitch trabajado del ejemplo. Ya están grabadas las seis sesiones:
+> mira cada una con sus slides al lado.
 
 <div align="center">
 
-[![Mira la S05 en YouTube](https://img.youtube.com/vi/QKRooRinkFw/maxresdefault.jpg)](https://youtu.be/QKRooRinkFw)
+[![Mira la S06 en YouTube](https://img.youtube.com/vi/UWn1whN1Bo8/maxresdefault.jpg)](https://youtu.be/UWn1whN1Bo8)
 
-**[▶ Mira la S05 · Atribuye su rendimiento: de dónde vino](https://youtu.be/QKRooRinkFw)**
+**[▶ Mira la S06 · Paper trading y el pitch de tu estrategia](https://youtu.be/UWn1whN1Bo8)**
+
+[▶ Mira la S05 · Atribuye su rendimiento: de dónde vino](https://youtu.be/QKRooRinkFw)
 
 [▶ Mira la S04 · Simula tus portafolios: el backtest, neto de costos](https://youtu.be/JpdJczxKkIM)
 
@@ -113,7 +116,7 @@ flowchart LR
 | 🟥 | [**S03 · Escribe tu hipótesis y construye los portafolios históricos**](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html)<br/>**Disponible** · [Video](https://youtu.be/rT40-64VxgI?t=522) · [HTML](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.html) · [PDF](S03%20Escribe%20tu%20hip%C3%B3tesis%20y%20construye%20los%20portafolios%20hist%C3%B3ricos.pdf) | Escribes la hipótesis de tu experimento 1 antes de la regla. Construyes tus portafolios históricos con lo que se sabía cada día: point in time, eventos corporativos y sectores. | Tu blueprint · tu regla y su control · tus portafolios |
 | 🟥 | [**S04 · Simula tus portafolios: el backtest, neto de costos**](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html)<br/>**Disponible** · [Video](https://youtu.be/JpdJczxKkIM) · [HTML](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.html) · [PDF](S04%20Simula%20tus%20portafolios%20-%20el%20backtest%2C%20neto%20de%20costos.pdf) | Conviertes tus portafolios en un historial con el Backtest Engine, neto de costos, contra tu control, el KN US Equity Core y SPY. Lo lees por periodo y das un primer vistazo a los modelos de factores. | Tu historial · tu `FINDINGS_1.md` |
 | 🟥 | [**S05 · Atribuye su rendimiento: de dónde vino**](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.html)<br/>**Disponible** · [Video](https://youtu.be/QKRooRinkFw) · [HTML](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.html) · [PDF](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.pdf) | Repartes tu historial por sector y por factor contra el KN US Equity Core: lo que pagó el mercado, y lo que es propio de tu regla. | De dónde vino su rendimiento · tu `RESULTS.md` |
-| 🟥 | [**S06 · Paper trading y el pitch de tu estrategia**](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html)<br/>**Disponible** · [HTML](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html) · [PDF](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.pdf) | Lees tu estrategia contra el filtro, en dos capas, y aprendes cómo se congela un portafolio y se corre en papel. La presentas en tu propia presentación. | Tu veredicto, por escrito · tu pitch |
+| 🟥 | [**S06 · Paper trading y el pitch de tu estrategia**](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html)<br/>**Disponible** · [Video](https://youtu.be/UWn1whN1Bo8) · [HTML](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html) · [PDF](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.pdf) | Lees tu estrategia contra el filtro, en dos capas, y aprendes cómo se congela un portafolio y se corre en papel. La presentas en tu propia presentación. | Tu veredicto, por escrito · tu pitch |
 
 ## S01 · Crea tu investigador y aprende a usar el Lab
 
