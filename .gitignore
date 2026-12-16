@@ -1,0 +1,11 @@
+# Keys stay on your computer, never here.
+.env
+.env.*
+*.lic
+
+# The operating system's and the editor's files.
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
