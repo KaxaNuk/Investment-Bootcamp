@@ -1,0 +1,11 @@
+# Las llaves se quedan en tu computadora, nunca aquí.
+.env
+.env.*
+*.lic
+
+# Archivos del sistema y del editor.
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
