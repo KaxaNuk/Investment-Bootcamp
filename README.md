@@ -21,6 +21,8 @@
 [![S05 slides: PDF](https://img.shields.io/badge/S05%20slides-PDF-E84328?style=for-the-badge)](S05%20Attribute%20Its%20Return%20-%20Where%20It%20Came%20From.pdf)
 [![S06 slides: HTML](https://img.shields.io/badge/S06%20slides-HTML-E84328?style=for-the-badge)](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.html)
 [![S06 slides: PDF](https://img.shields.io/badge/S06%20slides-PDF-E84328?style=for-the-badge)](S06%20Paper%20Trading%20and%20Your%20Strategy%27s%20Pitch.pdf)
+[![Pitch example: HTML](https://img.shields.io/badge/pitch%20example-HTML-121110?style=for-the-badge)](US%20Golden%20Flow%20Presentation.html)
+[![Pitch example: PDF](https://img.shields.io/badge/pitch%20example-PDF-121110?style=for-the-badge)](US%20Golden%20Flow%20Presentation.pdf)
 [![S01 video: YouTube](https://img.shields.io/badge/S01%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![S02 video: YouTube](https://img.shields.io/badge/S02%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![S03 video: YouTube](https://img.shields.io/badge/S03%20video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
@@ -46,6 +48,9 @@ and in your own computer, where `init-example` copies it. In the files it is cal
 > **New, December 2026: the handbook, and the six sessions made simpler.** The
 > [**Investment Bootcamp Handbook**](Investment%20Bootcamp%20Handbook.pdf) takes you from zero to your own strategy, step by step,
 > with no finance or code needed to start. The slides tell the same story, with the same figures.
+>
+> **And a whole pitch, on its own:** the [**US Golden Flow Presentation**](US%20Golden%20Flow%20Presentation.html) tells the example
+> strategy from its first idea to its verdict, in 33 slides. S06 no longer carries it inside.
 >
 > **The videos are of the earlier slides**, in Spanish. The steps are the same; the order of some
 > parts, and Golden-Flow's figures, are not. Where they differ, follow the slides and the handbook.
@@ -104,6 +109,14 @@ flowchart LR
 - Each chapter ends with a challenge for your own strategy, and how to know it went well.
 
 New here? Read its first chapter, then take S01.
+
+## 🎤 A whole pitch, to see how it is told
+
+[**US Golden Flow Presentation**](US%20Golden%20Flow%20Presentation.html) · [HTML](US%20Golden%20Flow%20Presentation.html) · [PDF](US%20Golden%20Flow%20Presentation.pdf): the example strategy as its
+authors present it. Ten ideas in 22 attempts, the one that stayed, what it did, and what could go
+wrong. Every figure is a hypothetical backtest. It is research, not investment advice.
+
+See it after S06, and then build yours: ten or twelve slides are enough.
 
 ## 🖥️ Open the slides
 
@@ -183,6 +196,7 @@ New here? Read its first chapter, then take S01.
 - **Goal.** Improve your strategy without fooling yourself, with one experiment and its own control;
   read the gate's eight questions; freeze your portfolio and run it on paper; and tell it in your own
   pitch.
+- **An example to see:** the [US Golden Flow Presentation](US%20Golden%20Flow%20Presentation.html), or its [PDF](US%20Golden%20Flow%20Presentation.pdf).
 - **You leave with:** your verdict, in writing; your pitch.
 - **Checkpoint, AI off:** why you compare with its own control; what the gate asks first; why you
   freeze; what a month on paper proves.
