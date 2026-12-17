@@ -21,6 +21,8 @@
 [![Slides de la S05: PDF](https://img.shields.io/badge/slides%20S05-PDF-E84328?style=for-the-badge)](S05%20Atribuye%20su%20rendimiento%20-%20de%20d%C3%B3nde%20vino.pdf)
 [![Slides de la S06: HTML](https://img.shields.io/badge/slides%20S06-HTML-E84328?style=for-the-badge)](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.html)
 [![Slides de la S06: PDF](https://img.shields.io/badge/slides%20S06-PDF-E84328?style=for-the-badge)](S06%20Paper%20trading%20y%20el%20pitch%20de%20tu%20estrategia.pdf)
+[![Ejemplo de pitch: HTML](https://img.shields.io/badge/ejemplo%20de%20pitch-HTML-121110?style=for-the-badge)](US%20Golden%20Flow%20Presentaci%C3%B3n.html)
+[![Ejemplo de pitch: PDF](https://img.shields.io/badge/ejemplo%20de%20pitch-PDF-121110?style=for-the-badge)](US%20Golden%20Flow%20Presentaci%C3%B3n.pdf)
 [![Video de la S01: YouTube](https://img.shields.io/badge/video%20S01-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/g_ETCXjbD0E)
 [![Video de la S02: YouTube](https://img.shields.io/badge/video%20S02-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rdh02OIDZvE)
 [![Video de la S03: YouTube](https://img.shields.io/badge/video%20S03-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rT40-64VxgI?t=522)
@@ -48,6 +50,9 @@ en tu computadora, donde `init-example` la copia. En los archivos se llama US-Go
 > [**Manual del Investment Bootcamp**](Manual%20del%20Investment%20Bootcamp.pdf) te lleva de cero a tu propia estrategia, paso a paso,
 > sin saber finanzas ni programar para empezar. Las slides cuentan la misma historia, con las mismas
 > cifras.
+>
+> **Y un pitch completo, aparte:** la [**US Golden Flow Presentación**](US%20Golden%20Flow%20Presentaci%C3%B3n.html) cuenta la estrategia
+> del ejemplo desde su primera idea hasta su veredicto, en 33 diapositivas. La S06 ya no la trae dentro.
 >
 > **Los videos son de las slides anteriores.** Los pasos son los mismos; el orden de algunas partes
 > y las cifras de Golden-Flow, no. Donde no coincidan, sigue las slides y el manual.
@@ -106,6 +111,14 @@ flowchart LR
 - Cada capítulo termina con un reto para tu propia estrategia, y cómo saber que salió bien.
 
 ¿Es tu primera vez aquí? Lee su primer capítulo y luego toma la S01.
+
+## 🎤 Un pitch completo, para ver cómo se cuenta
+
+[**US Golden Flow Presentación**](US%20Golden%20Flow%20Presentaci%C3%B3n.html) · [HTML](US%20Golden%20Flow%20Presentaci%C3%B3n.html) · [PDF](US%20Golden%20Flow%20Presentaci%C3%B3n.pdf): la estrategia del ejemplo como
+la presentan sus autores. Diez ideas en 22 intentos, la que se quedó, cómo le fue y qué puede salir
+mal. Cada cifra es un backtest hipotético. Es investigación, no asesoría de inversión.
+
+Mírala después de la S06 y luego haz la tuya: con diez o doce diapositivas basta.
 
 ## 🖥️ Abre las slides
 
@@ -187,6 +200,7 @@ flowchart LR
 - **Objetivo.** Mejoras tu estrategia sin engañarte, con un experimento y su propio control; lees las
   ocho preguntas del filtro; congelas tu portafolio y lo corres en papel; y la cuentas en tu propio
   pitch.
+- **Un ejemplo para ver:** la [US Golden Flow Presentación](US%20Golden%20Flow%20Presentaci%C3%B3n.html), o su [PDF](US%20Golden%20Flow%20Presentaci%C3%B3n.pdf).
 - **Te vas con:** tu veredicto, por escrito; tu pitch.
 - **Evaluación, sin IA:** por qué comparas con su propio control; qué pregunta primero el filtro; por
   qué congelas; qué prueba un mes en papel.
